@@ -17016,7 +17016,7 @@
 				)
 			)
 		)
-		(property "Basic" "Z"
+		(property "Basic" "B"
 			(at 38.1 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -17027,7 +17027,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C28485754"
+		(property "JLCPCB Part #" "C78395"
 			(at 38.1 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -17038,7 +17038,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Littelfuse"
+		(property "Manufacturer" "Brightking"
 			(at 38.1 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -17049,7 +17049,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "P4KE7.5CA"
+		(property "Manufacturer Part Number" "P6SMB6.8CA/TR13"
 			(at 38.1 96.52 90)
 			(hide yes)
 			(show_name no)
