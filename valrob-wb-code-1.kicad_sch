@@ -11141,7 +11141,7 @@
 				)
 			)
 		)
-		(property "Basic" "Z"
+		(property "Basic" "X"
 			(at 154.94 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -11152,7 +11152,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C2874885"
+		(property "JLCPCB Part #" "C52941391"
 			(at 154.94 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -11174,7 +11174,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "WS2812B-V5/W"
+		(property "Manufacturer Part Number" "WS2812B-B-V6"
 			(at 154.94 157.48 0)
 			(hide yes)
 			(show_name no)
