@@ -12101,7 +12101,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13881,6 +13881,39 @@
 				)
 			)
 		)
+		(property "Basic" "Z"
+			(at 144.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C144397"
+			(at 144.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "B6B-XH-A(LF)(SN)"
+			(at 144.78 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "893cfc50-19d0-437f-a94d-784a6c2ed2ea")
 		)
@@ -14207,7 +14240,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "NCD0805R1"
+		(property "JLCPCB Part #" "C84256"
 			(at 109.22 102.87 90)
 			(hide yes)
 			(show_name no)
@@ -14991,7 +15024,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "NCD0805R1"
+		(property "JLCPCB Part #" "C84256"
 			(at 31.75 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -15358,6 +15391,39 @@
 				)
 			)
 		)
+		(property "Basic" "Z"
+			(at 64.77 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C495685"
+			(at 64.77 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "B2B-XH-A-R(LF)(SN)"
+			(at 64.77 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c00867e1-0069-4b5a-87eb-93298517025a")
 		)
@@ -15430,6 +15496,39 @@
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 64.77 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Z"
+			(at 64.77 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C495685"
+			(at 64.77 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "B2B-XH-A-R(LF)(SN)"
+			(at 64.77 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15676,7 +15775,7 @@
 				)
 			)
 		)
-		(property "Basic" ""
+		(property "Basic" "Z"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -15687,7 +15786,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" ""
+		(property "JLCPCB Part #" "C144394"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -15709,7 +15808,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "B3B-XH-A(LF)(SN)"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -17097,6 +17196,39 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 132.08 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Z"
+			(at 132.08 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C495685"
+			(at 132.08 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "B2B-XH-A-R(LF)(SN)"
 			(at 132.08 140.97 0)
 			(hide yes)
 			(show_name no)
