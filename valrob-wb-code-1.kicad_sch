@@ -6338,8 +6338,8 @@
 		(uuid "428ef597-e5d7-4970-8e92-672f9b54c23c")
 	)
 	(rectangle
-		(start 86.36 109.22)
-		(end 132.08 161.29)
+		(start 85.09 114.3)
+		(end 130.81 166.37)
 		(stroke
 			(width 0)
 			(type dash)
@@ -6360,6 +6360,18 @@
 			(type none)
 		)
 		(uuid "6d518b02-3739-4a11-b8c2-031e70a92135")
+	)
+	(rectangle
+		(start 85.09 76.2)
+		(end 116.84 111.76)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a77ca94f-0290-4b48-aa75-32ea0ccafbfe")
 	)
 	(rectangle
 		(start 16.51 85.09)
@@ -6408,6 +6420,18 @@
 			(type none)
 		)
 		(uuid "f7063e6a-141c-48df-9807-345c25460ecc")
+	)
+	(text "LED indicators"
+		(exclude_from_sim no)
+		(at 100.838 80.518 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "08d8a4c0-4797-4055-8665-ee26874a9973")
 	)
 	(text "UART"
 		(exclude_from_sim no)
@@ -6460,7 +6484,7 @@
 	)
 	(text "DRV8837 DC Motor driver"
 		(exclude_from_sim no)
-		(at 108.204 158.496 0)
+		(at 106.934 163.576 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -6541,7 +6565,7 @@
 		(uuid "d5557b5d-a267-40a5-8fc7-8467f1e66eab")
 	)
 	(junction
-		(at 109.22 116.84)
+		(at 107.95 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "01060ea4-777d-4ef3-91dc-dcba65ff539f")
@@ -6571,7 +6595,7 @@
 		(uuid "11b5847b-b51c-45e1-9e2f-32780ceb5356")
 	)
 	(junction
-		(at 109.22 123.19)
+		(at 107.95 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "239ec5ab-185e-4b3f-a62d-22e1bc28fc5b")
@@ -6649,7 +6673,7 @@
 		(uuid "6d011d32-16bf-4af1-be6e-4feb9c870e4c")
 	)
 	(junction
-		(at 106.68 123.19)
+		(at 105.41 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75ec249c-e1e2-4b22-816f-7f56115e8ec8")
@@ -6715,7 +6739,7 @@
 		(uuid "aa814f81-8876-479a-8ac1-33d2877b8b5e")
 	)
 	(junction
-		(at 120.65 123.19)
+		(at 119.38 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6f6ffbb-b024-407e-8423-5aff3b6b5db0")
@@ -6900,6 +6924,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 88.9) (xy 90.17 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04169da0-6473-4828-b613-a3277f3e3605")
+	)
+	(wire
+		(pts
 			(xy 55.88 120.65) (xy 49.53 120.65)
 		)
 		(stroke
@@ -6940,7 +6974,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 133.35) (xy 99.06 133.35)
+			(xy 90.17 138.43) (xy 97.79 138.43)
 		)
 		(stroke
 			(width 0)
@@ -6950,7 +6984,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 116.84) (xy 109.22 123.19)
+			(xy 107.95 121.92) (xy 107.95 128.27)
 		)
 		(stroke
 			(width 0)
@@ -6960,7 +6994,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 116.84) (xy 110.49 116.84)
+			(xy 107.95 121.92) (xy 109.22 121.92)
 		)
 		(stroke
 			(width 0)
@@ -7040,6 +7074,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 48.26) (xy 31.75 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ccec8a0-8aff-4c71-8f23-c70d71b45b9e")
+	)
+	(wire
+		(pts
 			(xy 30.48 91.44) (xy 31.75 91.44)
 		)
 		(stroke
@@ -7097,6 +7141,26 @@
 			(type default)
 		)
 		(uuid "1f4e443c-f660-4d79-9562-0f0b965d63b8")
+	)
+	(wire
+		(pts
+			(xy 109.22 88.9) (xy 109.22 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ff63c7f-5f75-4383-a301-b96c8b93cb5c")
+	)
+	(wire
+		(pts
+			(xy 90.17 99.06) (xy 90.17 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d05e8c-9fdd-40bf-83a9-b21d67189a95")
 	)
 	(wire
 		(pts
@@ -7250,7 +7314,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 125.73) (xy 109.22 123.19)
+			(xy 107.95 130.81) (xy 107.95 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7260,7 +7324,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 123.19) (xy 97.79 123.19)
+			(xy 95.25 128.27) (xy 96.52 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7290,7 +7354,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 140.97) (xy 99.06 140.97)
+			(xy 91.44 146.05) (xy 97.79 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7300,7 +7364,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 123.19) (xy 120.65 125.73)
+			(xy 119.38 128.27) (xy 119.38 130.81)
 		)
 		(stroke
 			(width 0)
@@ -7330,6 +7394,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 99.06) (xy 99.06 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3af95d13-5739-46fb-95ab-a9dab33ef91c")
+	)
+	(wire
+		(pts
 			(xy 93.98 179.07) (xy 93.98 180.34)
 		)
 		(stroke
@@ -7347,16 +7421,6 @@
 			(type default)
 		)
 		(uuid "3c65b61e-4934-4288-960c-66c2749881a7")
-	)
-	(wire
-		(pts
-			(xy 62.23 86.36) (xy 77.47 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e0ef9c3-c3ef-4890-80eb-78c1776836ce")
 	)
 	(wire
 		(pts
@@ -7380,6 +7444,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 107.95) (xy 99.06 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4256fd55-4431-49ee-a7ab-7d35b546d18c")
+	)
+	(wire
+		(pts
 			(xy 38.1 91.44) (xy 38.1 92.71)
 		)
 		(stroke
@@ -7390,7 +7464,17 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 123.19) (xy 120.65 116.84)
+			(xy 109.22 99.06) (xy 109.22 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "450e75d0-577c-43d9-9145-df06ffb55241")
+	)
+	(wire
+		(pts
+			(xy 119.38 128.27) (xy 119.38 121.92)
 		)
 		(stroke
 			(width 0)
@@ -7630,6 +7714,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 107.95) (xy 109.22 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5deb12c1-19af-4d2e-82cd-df231f92ae3a")
+	)
+	(wire
+		(pts
 			(xy 57.15 160.02) (xy 55.88 160.02)
 		)
 		(stroke
@@ -7650,7 +7744,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 135.89) (xy 99.06 135.89)
+			(xy 90.17 140.97) (xy 97.79 140.97)
 		)
 		(stroke
 			(width 0)
@@ -7690,7 +7784,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 120.65) (xy 106.68 123.19)
+			(xy 105.41 125.73) (xy 105.41 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7730,6 +7824,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 48.26) (xy 21.59 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b58360d-7803-4850-8b1f-b612e8ebccf4")
+	)
+	(wire
+		(pts
 			(xy 49.53 130.81) (xy 62.23 130.81)
 		)
 		(stroke
@@ -7757,6 +7861,16 @@
 			(type default)
 		)
 		(uuid "6efd4f0c-f900-4142-9b9a-8ed128dcfd67")
+	)
+	(wire
+		(pts
+			(xy 31.75 30.48) (xy 31.75 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f52649d-e2a2-4128-b4e8-fd092d6e75b6")
 	)
 	(wire
 		(pts
@@ -7850,6 +7964,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 27.94) (xy 25.4 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a815a03-483d-4d3f-8b59-3f01e0ed79b8")
+	)
+	(wire
+		(pts
 			(xy 16.51 72.39) (xy 24.13 72.39)
 		)
 		(stroke
@@ -7940,7 +8064,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 151.13) (xy 109.22 152.4)
+			(xy 107.95 156.21) (xy 107.95 157.48)
 		)
 		(stroke
 			(width 0)
@@ -7990,7 +8114,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 135.89) (xy 119.38 135.89)
+			(xy 121.92 140.97) (xy 118.11 140.97)
 		)
 		(stroke
 			(width 0)
@@ -8007,6 +8131,16 @@
 			(type default)
 		)
 		(uuid "8ed361ae-5f26-41bf-bf29-65a5f4e94fad")
+	)
+	(wire
+		(pts
+			(xy 21.59 39.37) (xy 21.59 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fcdf4c5-c31f-4d28-9193-cf367417c0a7")
 	)
 	(wire
 		(pts
@@ -8030,6 +8164,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 30.48) (xy 21.59 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "931b55e6-e7cd-4d2e-aaa1-649fa229b65c")
+	)
+	(wire
+		(pts
 			(xy 234.95 45.72) (xy 234.95 46.99)
 		)
 		(stroke
@@ -8050,7 +8194,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 114.3) (xy 109.22 116.84)
+			(xy 107.95 119.38) (xy 107.95 121.92)
 		)
 		(stroke
 			(width 0)
@@ -8060,7 +8204,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 123.19) (xy 120.65 123.19)
+			(xy 116.84 128.27) (xy 119.38 128.27)
 		)
 		(stroke
 			(width 0)
@@ -8220,7 +8364,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 116.84) (xy 118.11 116.84)
+			(xy 119.38 121.92) (xy 116.84 121.92)
 		)
 		(stroke
 			(width 0)
@@ -8280,6 +8424,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 27.94) (xy 15.24 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3fbfe63-0819-41d0-baf9-c7b9872a4e47")
+	)
+	(wire
+		(pts
 			(xy 55.88 168.91) (xy 55.88 170.18)
 		)
 		(stroke
@@ -8290,7 +8444,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 123.19) (xy 110.49 123.19)
+			(xy 107.95 128.27) (xy 109.22 128.27)
 		)
 		(stroke
 			(width 0)
@@ -8307,6 +8461,16 @@
 			(type default)
 		)
 		(uuid "b65b3fae-5dc1-4518-8317-f8b8d210ea0c")
+	)
+	(wire
+		(pts
+			(xy 31.75 39.37) (xy 31.75 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b766e91a-4c37-47b2-85bc-4fef22ef3428")
 	)
 	(wire
 		(pts
@@ -8400,7 +8564,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 133.35) (xy 119.38 133.35)
+			(xy 121.92 138.43) (xy 118.11 138.43)
 		)
 		(stroke
 			(width 0)
@@ -8580,13 +8744,23 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 125.73) (xy 106.68 123.19)
+			(xy 105.41 130.81) (xy 105.41 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ce5b2758-eec0-4c11-880c-65e478bce40f")
+	)
+	(wire
+		(pts
+			(xy 99.06 88.9) (xy 99.06 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce7aca43-7edb-423b-8d09-419b24996fb7")
 	)
 	(wire
 		(pts
@@ -8650,7 +8824,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 123.19) (xy 96.52 124.46)
+			(xy 95.25 128.27) (xy 95.25 129.54)
 		)
 		(stroke
 			(width 0)
@@ -8720,7 +8894,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 123.19) (xy 105.41 123.19)
+			(xy 105.41 128.27) (xy 104.14 128.27)
 		)
 		(stroke
 			(width 0)
@@ -8787,6 +8961,16 @@
 			(type default)
 		)
 		(uuid "e8139f47-6224-43c6-b6f1-b56a067db8e9")
+	)
+	(wire
+		(pts
+			(xy 90.17 107.95) (xy 90.17 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e865db8f-ffa1-4350-a40c-39505ed82886")
 	)
 	(wire
 		(pts
@@ -8938,8 +9122,18 @@
 		)
 		(uuid "0892a018-6d37-42d3-bb48-c3d86b1d3dbf")
 	)
+	(label "LED_G"
+		(at 15.24 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16543e0c-67d1-4896-91a2-5d580677754e")
+	)
 	(label "~{SLEEP}"
-		(at 92.71 140.97 0)
+		(at 91.44 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8987,6 +9181,16 @@
 			(justify left bottom)
 		)
 		(uuid "457319ac-e9f5-46d9-970b-6bf01bad8d59")
+	)
+	(label "LED_R"
+		(at 25.4 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c39dde1-9894-4a94-8835-59b1166b04c0")
 	)
 	(label "XTAL_PL"
 		(at 154.94 181.61 270)
@@ -9039,7 +9243,7 @@
 		(uuid "8b497179-2da5-41e1-bfbe-e53ff449c277")
 	)
 	(label "IN1"
-		(at 91.44 133.35 0)
+		(at 90.17 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9179,7 +9383,7 @@
 		(uuid "fdbf42d0-1e95-4afc-99b4-3672949e508d")
 	)
 	(label "IN2"
-		(at 91.44 135.89 0)
+		(at 90.17 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9195,7 +9399,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 97.79 137.16) (xy 96.52 137.16) (xy 96.52 132.08) (xy 97.79 132.08)
+				(xy 96.52 142.24) (xy 95.25 142.24) (xy 95.25 137.16) (xy 96.52 137.16)
 			)
 			(stroke
 				(width 0)
@@ -9210,7 +9414,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 96.52 132.08 0)
+		(at 95.25 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9219,7 +9423,7 @@
 		)
 		(uuid "a6491aef-f90f-4717-a78b-96342bb3e803")
 		(property "Netclass" "PWM"
-			(at 90.678 129.286 0)
+			(at 89.408 134.366 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9230,7 +9434,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -69.85 40.64 0)
+			(at -71.12 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9321,7 +9525,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 101.6 123.19 90)
+		(at 100.33 128.27 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9331,7 +9535,7 @@
 		(dnp no)
 		(uuid "022eb446-e9a3-4cc8-8563-5f2aaa95284d")
 		(property "Reference" "C22"
-			(at 97.536 118.11 90)
+			(at 96.266 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9341,7 +9545,7 @@
 			)
 		)
 		(property "Value" "0u1"
-			(at 97.536 120.65 90)
+			(at 96.266 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9351,7 +9555,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 105.41 122.2248 0)
+			(at 104.14 127.3048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9362,7 +9566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 123.19 0)
+			(at 100.33 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9373,7 +9577,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 101.6 123.19 0)
+			(at 100.33 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9384,7 +9588,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 101.6 123.19 0)
+			(at 100.33 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9395,7 +9599,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C307331"
-			(at 101.6 123.19 0)
+			(at 100.33 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9406,7 +9610,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 101.6 123.19 0)
+			(at 100.33 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9417,7 +9621,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05B104KB54PNC"
-			(at 101.6 123.19 0)
+			(at 100.33 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10350,6 +10554,86 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 107.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11fe5a72-26f4-4f26-b7be-9bd070d8ae74")
+		(property "Reference" "#PWR049"
+			(at 99.06 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23f64443-7ee0-4799-90a5-29e30d243385")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -11657,6 +11941,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 99.06 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31577cfd-8d01-4278-a218-122c975b54ca")
+		(property "Reference" "#PWR048"
+			(at 99.06 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 99.06 84.836 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 99.06 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ac9a0cd-64d3-494f-b2f2-5e3350c9b5e3")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 124.46 179.07 0)
 		(unit 1)
@@ -11940,6 +12301,143 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 109.22 102.87 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4435e454-f3b8-4c86-bc12-07246569fdd0")
+		(property "Reference" "D13"
+			(at 111.506 98.044 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RED"
+			(at 111.506 100.584 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 109.22 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 109.22 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 109.22 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "NCD0805R1"
+			(at 109.22 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 109.22 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "NCD0805R1"
+			(at 109.22 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "14c0bc00-f19c-4c9c-b0bb-a2743af628ba")
+		)
+		(pin "1"
+			(uuid "e7cc2fa4-eb98-4edb-a5da-d2b52c8c4799")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -12510,6 +13008,143 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 31.75 43.18 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50ab8a46-52ef-443e-9e3b-152b2cb66768")
+		(property "Reference" "D15"
+			(at 34.036 38.354 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RED"
+			(at 34.036 40.894 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 31.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 31.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 31.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 31.75 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "NCD0805R1"
+			(at 31.75 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 31.75 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "NCD0805R1"
+			(at 31.75 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2e7f3f7e-b0d3-4252-9542-b0c6691cb8ea")
+		)
+		(pin "1"
+			(uuid "84fafd62-3c6a-43a3-ac56-61b5169c3ca8")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -13215,6 +13850,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 90.17 107.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5957e385-3f02-4758-971f-7f63d7ea21b9")
+		(property "Reference" "#PWR047"
+			(at 90.17 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 90.17 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e707e7c-ac30-4db3-9aaf-7b680c2143e8")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Buzzer")
 		(at 36.83 63.5 0)
 		(mirror y)
@@ -13334,6 +14049,130 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "BZ1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 109.22 93.98 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5dd8d3ad-ee68-47bf-95b9-fea9693d1645")
+		(property "Reference" "R25"
+			(at 112.776 90.678 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5k1"
+			(at 112.776 93.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 110.998 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 109.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 109.22 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF5101TCE"
+			(at 109.22 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 109.22 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C25905"
+			(at 109.22 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ee61080-f8f9-4b9f-b314-b7655a8e2932")
+		)
+		(pin "2"
+			(uuid "db591fa6-2d86-4c01-ae1f-32174cd102a9")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -13465,6 +14304,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 31.75 34.29 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ffe8db6-089b-487e-a2fd-66cc0fb88333")
+		(property "Reference" "R27"
+			(at 35.306 30.988 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5k1"
+			(at 35.306 33.528 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 33.528 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 31.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 31.75 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF5101TCE"
+			(at 31.75 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 31.75 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C25905"
+			(at 31.75 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a8f0564-90a2-4913-8397-828af46a211d")
+		)
+		(pin "2"
+			(uuid "f8524174-e912-4086-8244-008c695b1712")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 154.94 166.37 0)
 		(unit 1)
@@ -13537,6 +14500,84 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 90.17 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "621cb448-6409-4fdb-b783-96d9137eb135")
+		(property "Reference" "#PWR038"
+			(at 90.17 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_MCU"
+			(at 90.678 84.836 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 90.17 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf72e42d-1c99-4a9d-8821-110ef1923538")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -14112,7 +15153,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 128.27 135.89 0)
+		(at 127 140.97 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -14124,7 +15165,7 @@
 		(fields_autoplaced yes)
 		(uuid "73b22c79-9f80-4b19-9e14-7de7e963eeb5")
 		(property "Reference" "J6"
-			(at 128.27 129.54 0)
+			(at 127 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14134,7 +15175,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02"
-			(at 128.27 129.54 0)
+			(at 127 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14145,7 +15186,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 128.27 135.89 0)
+			(at 127 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14156,7 +15197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 135.89 0)
+			(at 127 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14167,7 +15208,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 128.27 135.89 0)
+			(at 127 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14187,6 +15228,130 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 99.06 93.98 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76825df9-9de0-4bdd-aa7a-2cc407ff9851")
+		(property "Reference" "R24"
+			(at 102.616 90.678 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5k1"
+			(at 102.616 93.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 100.838 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 99.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 99.06 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF5101TCE"
+			(at 99.06 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 99.06 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C25905"
+			(at 99.06 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a67cf087-c579-4c61-9c95-efd1fd50c8a7")
+		)
+		(pin "2"
+			(uuid "894adf2d-d688-4736-8b06-cf90eda8bf5a")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -14475,7 +15640,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 114.3 116.84 270)
+		(at 113.03 121.92 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14485,7 +15650,7 @@
 		(dnp no)
 		(uuid "7cd1a510-d115-4bae-842e-facaf7a24169")
 		(property "Reference" "C23"
-			(at 118.11 112.776 90)
+			(at 116.84 117.856 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14495,7 +15660,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 118.11 115.316 90)
+			(at 116.84 120.396 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14505,7 +15670,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 110.49 117.8052 0)
+			(at 109.22 122.8852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14516,7 +15681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 116.84 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14527,7 +15692,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 114.3 116.84 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14538,7 +15703,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 114.3 116.84 90)
+			(at 113.03 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14549,7 +15714,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C45783"
-			(at 114.3 116.84 90)
+			(at 113.03 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14560,7 +15725,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 114.3 116.84 90)
+			(at 113.03 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14571,7 +15736,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL21A226MAQNNNE"
-			(at 114.3 116.84 90)
+			(at 113.03 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14591,6 +15756,130 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 90.17 93.98 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82944429-1980-4415-b0e8-4cf67a1a1365")
+		(property "Reference" "R23"
+			(at 93.726 90.678 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5k1"
+			(at 93.726 93.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 91.948 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 90.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 90.17 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF5101TCE"
+			(at 90.17 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 90.17 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C25905"
+			(at 90.17 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cee670b5-584d-4b75-af8a-9a69161fc9c0")
+		)
+		(pin "2"
+			(uuid "92095b33-35f0-4bcd-8380-fd175fe2b918")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -14953,6 +16242,280 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 90.17 102.87 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "890d25f2-a5d0-459b-b3e4-03fedc48734f")
+		(property "Reference" "D11"
+			(at 95.25 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GREEN"
+			(at 96.774 100.584 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec "
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "KT-0805G"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2297"
+			(at 90.17 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b16c18cf-2bf7-46bf-a406-19252f7dc76d")
+		)
+		(pin "2"
+			(uuid "bbe8b4a4-bdf8-4d91-a65d-f26175cbbcbd")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 99.06 102.87 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "897dc70e-e78b-4bdf-8d86-321679b7c7e4")
+		(property "Reference" "D12"
+			(at 104.14 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GREEN"
+			(at 105.664 100.584 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec "
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "KT-0805G"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2297"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c17dabb2-954c-4a70-bc34-4e6844fcfe1c")
+		)
+		(pin "2"
+			(uuid "cc0a7ec7-b9f6-42b1-956a-1d18261d23f5")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -15719,7 +17282,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 124.46 0)
+		(at 95.25 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15730,7 +17293,7 @@
 		(fields_autoplaced yes)
 		(uuid "991b62fd-76ac-4213-9363-ef1e2e42443b")
 		(property "Reference" "#PWR041"
-			(at 96.52 130.81 0)
+			(at 95.25 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15741,7 +17304,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 129.54 0)
+			(at 95.25 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15752,7 +17315,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 124.46 0)
+			(at 95.25 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15763,7 +17326,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 124.46 0)
+			(at 95.25 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15774,7 +17337,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 124.46 0)
+			(at 95.25 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15798,7 +17361,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 114.3 123.19 270)
+		(at 113.03 128.27 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15808,7 +17371,7 @@
 		(dnp no)
 		(uuid "997bd41f-89b7-4603-8396-01dfdd34ec1e")
 		(property "Reference" "C24"
-			(at 118.11 119.126 90)
+			(at 116.84 124.206 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15818,7 +17381,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 118.11 121.666 90)
+			(at 116.84 126.746 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15828,7 +17391,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 110.49 124.1552 0)
+			(at 109.22 129.2352 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15839,7 +17402,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 123.19 0)
+			(at 113.03 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15850,7 +17413,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 114.3 123.19 0)
+			(at 113.03 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15861,7 +17424,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 114.3 123.19 90)
+			(at 113.03 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15872,7 +17435,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C45783"
-			(at 114.3 123.19 90)
+			(at 113.03 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15883,7 +17446,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 114.3 123.19 90)
+			(at 113.03 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15894,7 +17457,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL21A226MAQNNNE"
-			(at 114.3 123.19 90)
+			(at 113.03 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15921,7 +17484,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 125.73 0)
+		(at 119.38 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15932,7 +17495,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ae71539-cba4-474e-861f-fb22edc430c0")
 		(property "Reference" "#PWR046"
-			(at 120.65 132.08 0)
+			(at 119.38 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15943,7 +17506,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 130.81 0)
+			(at 119.38 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15954,7 +17517,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 125.73 0)
+			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15965,7 +17528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 125.73 0)
+			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15976,7 +17539,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 125.73 0)
+			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17191,6 +18754,86 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 109.22 107.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bc019ae0-3cf8-4249-86fc-1cbbccb5c4b2")
+		(property "Reference" "#PWR066"
+			(at 109.22 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c83e3a06-0e66-4c0d-8300-93f7b8511259")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 214.63 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -17677,7 +19320,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 152.4 0)
+		(at 107.95 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17688,7 +19331,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfbee3a5-da27-4cd3-9f72-d857158b06d2")
 		(property "Reference" "#PWR044"
-			(at 109.22 158.75 0)
+			(at 107.95 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17699,7 +19342,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 157.48 0)
+			(at 107.95 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17710,7 +19353,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 152.4 0)
+			(at 107.95 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17721,7 +19364,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 152.4 0)
+			(at 107.95 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17732,7 +19375,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 152.4 0)
+			(at 107.95 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17872,6 +19515,164 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 21.59 48.26 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3416977-f989-4cf0-8d52-61b94e9948c1")
+		(property "Reference" "#PWR067"
+			(at 21.59 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 21.59 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "035f3e73-f47f-442e-9be0-393ca4da408d")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 109.22 88.9 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c3536fd9-5f1c-4396-9902-a18580a81e34")
+		(property "Reference" "#PWR056"
+			(at 109.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 109.728 84.836 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 109.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f0e5137-635f-44dc-85df-b29184df3c8e")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -18750,7 +20551,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 106.68 120.65 0)
+		(at 105.41 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18760,7 +20561,7 @@
 		(dnp no)
 		(uuid "d6e9619a-b484-4349-ba80-66f676778f8a")
 		(property "Reference" "#PWR042"
-			(at 106.68 124.46 0)
+			(at 105.41 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18771,7 +20572,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 103.632 117.348 0)
+			(at 102.362 122.428 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18781,7 +20582,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 120.65 0)
+			(at 105.41 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18792,7 +20593,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 120.65 0)
+			(at 105.41 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18803,7 +20604,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 106.68 120.65 0)
+			(at 105.41 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19263,6 +21064,130 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 21.59 34.29 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db098a97-39ea-42e3-aadd-b2c2dcb9ccd0")
+		(property "Reference" "R26"
+			(at 25.146 30.988 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5k1"
+			(at 25.146 33.528 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 23.368 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 21.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Uniroyal Elec"
+			(at 21.59 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0402WGF5101TCE"
+			(at 21.59 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 21.59 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C25905"
+			(at 21.59 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1ffc96c-5bed-4691-823e-55e0d91c1109")
+		)
+		(pin "2"
+			(uuid "eace85b2-1bdf-42f4-b4b5-98062df26453")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 227.33 41.91 0)
 		(unit 1)
@@ -19472,7 +21397,7 @@
 	)
 	(symbol
 		(lib_id "Driver_Motor:DRV8837")
-		(at 109.22 138.43 0)
+		(at 107.95 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19482,7 +21407,7 @@
 		(dnp no)
 		(uuid "e297a29f-fc75-4254-bb2f-507871fc6e93")
 		(property "Reference" "U5"
-			(at 102.87 151.13 0)
+			(at 101.6 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19493,7 +21418,7 @@
 			)
 		)
 		(property "Value" "DRV8837"
-			(at 114.046 151.13 0)
+			(at 112.776 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19504,7 +21429,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
-			(at 109.22 160.02 0)
+			(at 107.95 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19515,7 +21440,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
-			(at 109.22 138.43 0)
+			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19526,7 +21451,7 @@
 			)
 		)
 		(property "Description" "H-Bridge driver, 1.8A, Low Voltage, PWM input, WSON-8"
-			(at 109.22 138.43 0)
+			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19537,7 +21462,7 @@
 			)
 		)
 		(property "Basic" "X"
-			(at 109.22 138.43 0)
+			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19548,7 +21473,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C39159"
-			(at 109.22 138.43 0)
+			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19559,7 +21484,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 109.22 138.43 0)
+			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19570,7 +21495,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "DRV8837DSGR"
-			(at 109.22 138.43 0)
+			(at 107.95 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19744,8 +21669,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 109.22 114.3 0)
+		(lib_id "Device:LED")
+		(at 21.59 43.18 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19753,30 +21679,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e46591df-3234-4d79-9caf-ac19a6fd4a39")
-		(property "Reference" "#PWR043"
-			(at 109.22 118.11 0)
-			(hide yes)
+		(uuid "e433b7db-3280-470e-b654-d11147d4a4d6")
+		(property "Reference" "D14"
+			(at 26.67 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "+5V"
-			(at 110.998 110.744 0)
+		(property "Value" "GREEN"
+			(at 28.194 40.894 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 109.22 114.3 0)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 21.59 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19787,7 +21714,142 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 114.3 0)
+			(at 21.59 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 21.59 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 21.59 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec "
+			(at 21.59 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "KT-0805G"
+			(at 21.59 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 21.59 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C2297"
+			(at 21.59 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb37750e-b75a-4228-86f3-25f9725f45d2")
+		)
+		(pin "2"
+			(uuid "6854a015-b9ec-4e79-b16c-dccfd2fc4d7a")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 107.95 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e46591df-3234-4d79-9caf-ac19a6fd4a39")
+		(property "Reference" "#PWR043"
+			(at 107.95 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 109.728 115.824 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19798,7 +21860,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 109.22 114.3 0)
+			(at 107.95 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19815,6 +21877,86 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 31.75 48.26 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eaf5eb63-f5d9-444a-9cc3-5988437e24b7")
+		(property "Reference" "#PWR068"
+			(at 31.75 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 31.75 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 31.75 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe135cf3-5b7c-44de-9223-182ebae9a8e6")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
