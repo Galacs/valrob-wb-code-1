@@ -3231,6 +3231,267 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Driver_Motor:DRV8837"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 6.35 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DRV8837"
+				(at -10.16 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "H-Bridge driver, 1.8A, Low Voltage, PWM input, WSON-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "half bridge driver"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "WSON*1EP*2x2mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DRV8837_0_1"
+				(rectangle
+					(start -7.62 10.16)
+					(end 7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DRV8837_1_1"
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "OUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "IN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "IN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "~{SLEEP}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 12.7 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "GLCS:H5VU10U"
 			(pin_numbers
 				(hide yes)
@@ -6077,6 +6338,18 @@
 		(uuid "428ef597-e5d7-4970-8e92-672f9b54c23c")
 	)
 	(rectangle
+		(start 86.36 109.22)
+		(end 132.08 161.29)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5b02628d-b59f-45d5-bf91-14443d6f70fc")
+	)
+	(rectangle
 		(start 85.09 168.91)
 		(end 138.43 195.58)
 		(stroke
@@ -6185,6 +6458,18 @@
 		)
 		(uuid "4c33992e-12b8-4c1a-b268-5bb2fa912337")
 	)
+	(text "DRV8837 DC Motor driver"
+		(exclude_from_sim no)
+		(at 108.204 158.496 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "62698abe-3d16-40a5-9fe7-04a280f62ce0")
+	)
 	(text "EN RC delay"
 		(exclude_from_sim no)
 		(at 154.178 78.74 0)
@@ -6256,6 +6541,12 @@
 		(uuid "d5557b5d-a267-40a5-8fc7-8467f1e66eab")
 	)
 	(junction
+		(at 109.22 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01060ea4-777d-4ef3-91dc-dcba65ff539f")
+	)
+	(junction
 		(at 62.23 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6278,6 +6569,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11b5847b-b51c-45e1-9e2f-32780ceb5356")
+	)
+	(junction
+		(at 109.22 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "239ec5ab-185e-4b3f-a62d-22e1bc28fc5b")
 	)
 	(junction
 		(at 166.37 181.61)
@@ -6352,6 +6649,12 @@
 		(uuid "6d011d32-16bf-4af1-be6e-4feb9c870e4c")
 	)
 	(junction
+		(at 106.68 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75ec249c-e1e2-4b22-816f-7f56115e8ec8")
+	)
+	(junction
 		(at 55.88 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6410,6 +6713,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa814f81-8876-479a-8ac1-33d2877b8b5e")
+	)
+	(junction
+		(at 120.65 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6f6ffbb-b024-407e-8423-5aff3b6b5db0")
 	)
 	(junction
 		(at 234.95 45.72)
@@ -6628,6 +6937,36 @@
 			(type default)
 		)
 		(uuid "0ad0df38-f688-4a00-ade0-d8b250cea2c4")
+	)
+	(wire
+		(pts
+			(xy 91.44 133.35) (xy 99.06 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f1d8442-c5a2-4e91-a8ae-9cf94c3d2c7f")
+	)
+	(wire
+		(pts
+			(xy 109.22 116.84) (xy 109.22 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10d41848-8596-4307-94cf-c364c440bf36")
+	)
+	(wire
+		(pts
+			(xy 109.22 116.84) (xy 110.49 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1209fb05-0725-4426-970e-bf8522da638c")
 	)
 	(wire
 		(pts
@@ -6911,6 +7250,26 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 125.73) (xy 109.22 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3512e6bb-bf76-40fe-a43f-ddb36b822fe6")
+	)
+	(wire
+		(pts
+			(xy 96.52 123.19) (xy 97.79 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "357952a3-38f9-495f-8942-ec37036cf7f8")
+	)
+	(wire
+		(pts
 			(xy 234.95 43.18) (xy 234.95 45.72)
 		)
 		(stroke
@@ -6928,6 +7287,26 @@
 			(type default)
 		)
 		(uuid "36b94c58-673d-4682-a3b9-b11d36faf0fb")
+	)
+	(wire
+		(pts
+			(xy 92.71 140.97) (xy 99.06 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38dd91e6-2ade-40b5-b8f1-68c0de00e990")
+	)
+	(wire
+		(pts
+			(xy 120.65 123.19) (xy 120.65 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a41a97b-0a66-47a7-abfd-80588befcc03")
 	)
 	(wire
 		(pts
@@ -7008,6 +7387,16 @@
 			(type default)
 		)
 		(uuid "44b0d5a1-053f-405a-afff-5956497547c3")
+	)
+	(wire
+		(pts
+			(xy 120.65 123.19) (xy 120.65 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "470053cf-8b02-4a96-b1e0-edf1155bdac4")
 	)
 	(wire
 		(pts
@@ -7261,6 +7650,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 135.89) (xy 99.06 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6116fe87-2d3b-44d3-ba4f-769a72e8ad74")
+	)
+	(wire
+		(pts
 			(xy 62.23 83.82) (xy 77.47 83.82)
 		)
 		(stroke
@@ -7288,6 +7687,16 @@
 			(type default)
 		)
 		(uuid "660b012b-9e0b-4308-aa33-e64f90a0ab08")
+	)
+	(wire
+		(pts
+			(xy 106.68 120.65) (xy 106.68 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67fc85b4-14d7-42a0-8e02-1b8d14113160")
 	)
 	(wire
 		(pts
@@ -7531,6 +7940,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 151.13) (xy 109.22 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8958fbb7-6a4b-46eb-abb8-99e0d67178de")
+	)
+	(wire
+		(pts
 			(xy 212.09 27.94) (xy 213.36 27.94)
 		)
 		(stroke
@@ -7568,6 +7987,16 @@
 			(type default)
 		)
 		(uuid "8af3855e-901f-479a-bac5-8354e47a233c")
+	)
+	(wire
+		(pts
+			(xy 123.19 135.89) (xy 119.38 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c4fc2e2-c36f-4604-93f6-9c9a1eb6e4fd")
 	)
 	(wire
 		(pts
@@ -7618,6 +8047,26 @@
 			(type default)
 		)
 		(uuid "95db2be1-a631-414d-b09d-e7703543212e")
+	)
+	(wire
+		(pts
+			(xy 109.22 114.3) (xy 109.22 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9651dc2d-cf67-49c8-b51d-abebdfc5cf72")
+	)
+	(wire
+		(pts
+			(xy 118.11 123.19) (xy 120.65 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99477c59-083a-4512-94c9-2be834a90a07")
 	)
 	(wire
 		(pts
@@ -7771,6 +8220,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 116.84) (xy 118.11 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7e790b2-0bc1-4d09-ba8a-ea9850127879")
+	)
+	(wire
+		(pts
 			(xy 36.83 120.65) (xy 38.1 120.65)
 		)
 		(stroke
@@ -7828,6 +8287,16 @@
 			(type default)
 		)
 		(uuid "b3fc9658-742d-4bd9-a03e-d24ee630c917")
+	)
+	(wire
+		(pts
+			(xy 109.22 123.19) (xy 110.49 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4fcdf2c-854f-434f-a795-71a24444032a")
 	)
 	(wire
 		(pts
@@ -7928,6 +8397,16 @@
 			(type default)
 		)
 		(uuid "c28fa46e-490c-4ea5-964a-fd394708e6af")
+	)
+	(wire
+		(pts
+			(xy 123.19 133.35) (xy 119.38 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c346fb91-223b-4134-a9d6-e010ff42b683")
 	)
 	(wire
 		(pts
@@ -8101,6 +8580,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 125.73) (xy 106.68 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5b2758-eec0-4c11-880c-65e478bce40f")
+	)
+	(wire
+		(pts
 			(xy 55.88 160.02) (xy 55.88 161.29)
 		)
 		(stroke
@@ -8161,6 +8650,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 123.19) (xy 96.52 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1b93757-c10f-422c-9605-f2cb5a59a731")
+	)
+	(wire
+		(pts
 			(xy 119.38 181.61) (xy 121.92 181.61)
 		)
 		(stroke
@@ -8218,6 +8717,16 @@
 			(type default)
 		)
 		(uuid "da465b02-51d1-404d-a683-1962285ec8d0")
+	)
+	(wire
+		(pts
+			(xy 106.68 123.19) (xy 105.41 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dee23909-1ea8-4431-89b6-73c9976369fa")
 	)
 	(wire
 		(pts
@@ -8429,6 +8938,16 @@
 		)
 		(uuid "0892a018-6d37-42d3-bb48-c3d86b1d3dbf")
 	)
+	(label "~{SLEEP}"
+		(at 92.71 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "167e7c38-ee7f-443e-9d85-51e019c0211c")
+	)
 	(label "D-"
 		(at 269.24 73.66 180)
 		(effects
@@ -8518,6 +9037,16 @@
 			(justify left bottom)
 		)
 		(uuid "8b497179-2da5-41e1-bfbe-e53ff449c277")
+	)
+	(label "IN1"
+		(at 91.44 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "946dac80-8a5c-47f3-8102-092de289fb8f")
 	)
 	(label "CANL"
 		(at 49.53 133.35 0)
@@ -8649,6 +9178,69 @@
 		)
 		(uuid "fdbf42d0-1e95-4afc-99b4-3672949e508d")
 	)
+	(label "IN2"
+		(at 91.44 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fdfa62ed-979b-4f88-9e4d-b49862588b03")
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 97.79 137.16) (xy 96.52 137.16) (xy 96.52 132.08) (xy 97.79 132.08)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "8d475648-7ec0-4d05-87ad-1ff715b3547e")
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 96.52 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6491aef-f90f-4717-a78b-96342bb3e803")
+		(property "Netclass" "PWM"
+			(at 90.678 129.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -69.85 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 234.95 43.18 0)
@@ -8722,6 +9314,129 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 101.6 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "022eb446-e9a3-4cc8-8563-5f2aaa95284d")
+		(property "Reference" "C22"
+			(at 97.536 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0u1"
+			(at 97.536 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 105.41 122.2248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics "
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05B104KB54PNC"
+			(at 101.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4c3bd4ef-f5c8-4520-86d0-66adf7a11d79")
+		)
+		(pin "1"
+			(uuid "3ebc93d2-c6b2-4f39-a7d7-912cc4f68078")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -13396,6 +14111,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 128.27 135.89 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73b22c79-9f80-4b19-9e14-7de7e963eeb5")
+		(property "Reference" "J6"
+			(at 128.27 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 128.27 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+			(at 128.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 128.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "193d862a-51ba-4e61-81c1-a7103b028f96")
+		)
+		(pin "2"
+			(uuid "366f6e47-232a-463c-bd38-2e301b255082")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 33.02 96.52 0)
 		(unit 1)
@@ -13671,6 +14468,129 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 114.3 116.84 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7cd1a510-d115-4bae-842e-facaf7a24169")
+		(property "Reference" "C23"
+			(at 118.11 112.776 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22u"
+			(at 118.11 115.316 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 110.49 117.8052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 114.3 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C45783"
+			(at 114.3 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics "
+			(at 114.3 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL21A226MAQNNNE"
+			(at 114.3 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cb1d7bc2-8cef-449e-8e13-8624425cad38")
+		)
+		(pin "1"
+			(uuid "93c82e34-66dc-48c7-9607-9009e9c84758")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -14792,6 +15712,287 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "991b62fd-76ac-4213-9363-ef1e2e42443b")
+		(property "Reference" "#PWR041"
+			(at 96.52 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e02b7b21-bd11-4254-9877-f750135b091b")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 114.3 123.19 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "997bd41f-89b7-4603-8396-01dfdd34ec1e")
+		(property "Reference" "C24"
+			(at 118.11 119.126 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22u"
+			(at 118.11 121.666 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 110.49 124.1552 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 114.3 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 114.3 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C45783"
+			(at 114.3 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics "
+			(at 114.3 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL21A226MAQNNNE"
+			(at 114.3 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5676700b-8cb5-4256-b990-037b8a48139b")
+		)
+		(pin "1"
+			(uuid "2fb8f9ba-d6b1-4be1-b3c5-9b4252f59777")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ae71539-cba4-474e-861f-fb22edc430c0")
+		(property "Reference" "#PWR046"
+			(at 120.65 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0716402-6179-47e8-a8bd-95ba01a16c7a")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -16475,6 +17676,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 109.22 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfbee3a5-da27-4cd3-9f72-d857158b06d2")
+		(property "Reference" "#PWR044"
+			(at 109.22 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14184679-4417-4a9a-9ce2-acf85dc5d223")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 27.94 72.39 90)
 		(unit 1)
@@ -17470,6 +18750,83 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
+		(at 106.68 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6e9619a-b484-4349-ba80-66f676778f8a")
+		(property "Reference" "#PWR042"
+			(at 106.68 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 103.632 117.348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 106.68 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd6ce386-168d-459c-81c5-288dd8fec606")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
 		(at 175.26 26.67 0)
 		(unit 1)
 		(body_style 1)
@@ -18114,6 +19471,152 @@
 		)
 	)
 	(symbol
+		(lib_id "Driver_Motor:DRV8837")
+		(at 109.22 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e297a29f-fc75-4254-bb2f-507871fc6e93")
+		(property "Reference" "U5"
+			(at 102.87 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DRV8837"
+			(at 114.046 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+			(at 109.22 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+			(at 109.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "H-Bridge driver, 1.8A, Low Voltage, PWM input, WSON-8"
+			(at 109.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "X"
+			(at 109.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C39159"
+			(at 109.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 109.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "DRV8837DSGR"
+			(at 109.22 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "d04fff64-66f4-400c-918c-25100304aa50")
+		)
+		(pin "4"
+			(uuid "057670a5-c626-4479-adba-baac0e0ddd98")
+		)
+		(pin "2"
+			(uuid "dd620ec6-bb26-4827-a9f7-65e402ddd055")
+		)
+		(pin "3"
+			(uuid "bbbc0459-451c-4170-b0bc-b740e3c7a873")
+		)
+		(pin "6"
+			(uuid "763c2254-4783-4356-9713-aa41113289f3")
+		)
+		(pin "7"
+			(uuid "99695655-09dd-4ebf-be71-78a7c40b55ad")
+		)
+		(pin "1"
+			(uuid "b946a751-da56-4129-8b56-3f98bf1d6512")
+		)
+		(pin "8"
+			(uuid "4b4c9cd5-469e-48bc-8a2a-be7d4585165a")
+		)
+		(pin "9"
+			(uuid "84c2821f-3dfe-4009-a2b3-2e4625da85d9")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_TVS")
 		(at 38.1 96.52 90)
 		(unit 1)
@@ -18235,6 +19738,83 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 109.22 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e46591df-3234-4d79-9caf-ac19a6fd4a39")
+		(property "Reference" "#PWR043"
+			(at 109.22 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 110.998 110.744 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 109.22 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92688d15-0245-4e0c-b740-3bba27218dc0")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
