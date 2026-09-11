@@ -13554,7 +13554,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GLCS:DFN-6-1EP_2x2mm_P0.5mm_ST"
+		(property "Footprint" "Package_DFN_QFN:DFN-6-1EP_3x3mm_P0.95mm_EP1.7x2.6mm"
 			(at 110.49 173.355 0)
 			(hide yes)
 			(show_name no)
