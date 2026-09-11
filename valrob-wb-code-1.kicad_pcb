@@ -18131,7 +18131,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U4-GPIO6{slash}ADC1_CH5-Pad11)")
 			(pinfunction "GPIO6/ADC1_CH5_11")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0f27b6ba-a2a0-4fd1-91ac-a7927aa1a195")
 		)
 		(pad "12" smd roundrect
@@ -18141,7 +18141,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U4-GPIO7{slash}ADC1_CH6-Pad12)")
 			(pinfunction "GPIO7/ADC1_CH6_12")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "e7b1f39b-265a-429e-a342-17ea92caafb6")
 		)
 		(pad "13" smd roundrect
@@ -18151,7 +18151,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U4-GPIO8{slash}ADC1_CH7-Pad13)")
 			(pinfunction "GPIO8/ADC1_CH7_13")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "a7957822-224f-4c54-8115-347a67f0a278")
 		)
 		(pad "14" smd roundrect
