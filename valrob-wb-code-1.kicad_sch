@@ -4327,7 +4327,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "GLCS:LDL212PV33R"
+		(symbol "GLCS:LDL112PV33R"
 			(pin_names
 				(offset 0.254)
 			)
@@ -4346,7 +4346,7 @@
 					)
 				)
 			)
-			(property "Value" "LDL212PV33R"
+			(property "Value" "LDL112PV33R"
 				(at 0 5.588 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4369,7 +4369,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/ldl212.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/ldl112.pdf"
 				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4413,7 +4413,7 @@
 					)
 				)
 			)
-			(symbol "LDL212PV33R_0_1"
+			(symbol "LDL112PV33R_0_1"
 				(rectangle
 					(start -6.35 4.445)
 					(end 6.35 -6.35)
@@ -4426,11 +4426,11 @@
 					)
 				)
 			)
-			(symbol "LDL212PV33R_1_1"
-				(pin power_in line
-					(at 0 -8.89 90)
+			(symbol "LDL112PV33R_1_1"
+				(pin input line
+					(at -8.89 0 0)
 					(length 2.54)
-					(name "GND"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4445,10 +4445,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at 8.89 0 180)
+				(pin power_in line
+					(at 0 -8.89 90)
 					(length 2.54)
-					(name "VSENSE"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4456,6 +4456,44 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 -8.89 90)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 -8.89 90)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4473,7 +4511,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4491,7 +4529,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4499,17 +4537,18 @@
 						)
 					)
 				)
-				(pin input line
-					(at -8.89 0 0)
+				(pin power_in line
+					(at 0 -8.89 90)
 					(length 2.54)
-					(name "EN"
+					(hide yes)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "6"
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7897,12 +7936,6 @@
 		(uuid "43e649a0-8673-4769-b8f3-97326067121f")
 	)
 	(junction
-		(at 121.92 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "484369e0-358e-474e-b183-e7cefe22bd4b")
-	)
-	(junction
 		(at 99.06 179.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8391,16 +8424,6 @@
 			(type default)
 		)
 		(uuid "1afea13b-e84f-492d-98e5-33c9f0126f2f")
-	)
-	(wire
-		(pts
-			(xy 121.92 181.61) (xy 121.92 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ca0b4a1-70f5-4485-81e6-eb944f948454")
 	)
 	(wire
 		(pts
@@ -8934,7 +8957,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 179.07) (xy 121.92 179.07)
+			(xy 119.38 179.07) (xy 124.46 179.07)
 		)
 		(stroke
 			(width 0)
@@ -9481,16 +9504,6 @@
 			(type default)
 		)
 		(uuid "7bad1792-b0b8-4059-a8a0-f08936537def")
-	)
-	(wire
-		(pts
-			(xy 121.92 179.07) (xy 124.46 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c44eeca-bd3c-451d-ae16-f0ad7a35f5ee")
 	)
 	(wire
 		(pts
@@ -10531,16 +10544,6 @@
 			(type default)
 		)
 		(uuid "d1b93757-c10f-422c-9605-f2cb5a59a731")
-	)
-	(wire
-		(pts
-			(xy 119.38 181.61) (xy 121.92 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3c15c14-3548-4749-a34e-2784bc52b886")
 	)
 	(wire
 		(pts
@@ -13521,6 +13524,101 @@
 		)
 	)
 	(symbol
+		(lib_id "GLCS:LDL112PV33R")
+		(at 110.49 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a48fbfe-2739-4646-9ef1-2d6c5547b3d3")
+		(property "Reference" "U2"
+			(at 118.11 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LDL112PV33R"
+			(at 111.252 175.768 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GLCS:DFN-6-1EP_2x2mm_P0.5mm_ST"
+			(at 110.49 173.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/ldl112.pdf"
+			(at 110.49 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.2A Low Dropout Voltage Regulator, High PSSR, Fixed Output 3.3V, DFN6 (2x)"
+			(at 110.49 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5897c205-bb5f-4597-9779-412c6b9ea326")
+		)
+		(pin "6"
+			(uuid "3ccc9031-14e0-46c5-aa8c-cd76e9cdf59e")
+		)
+		(pin "3"
+			(uuid "feb059c7-7593-415f-a6a5-40264325ec11")
+		)
+		(pin "7"
+			(uuid "8df7f5f0-3dd0-4c4f-8191-227e4dd226d9")
+		)
+		(pin "4"
+			(uuid "77471eff-bc31-4dd0-912b-8ad9ca1105b0")
+		)
+		(pin "1"
+			(uuid "480d52e4-2e1c-41a9-8062-c24e29618aca")
+		)
+		(pin "4"
+			(uuid "a6167f76-aa64-4634-b3f9-ac319d70cf0c")
+		)
+		(instances
+			(project "valrob-wb-code-1"
+				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "GLCS:H5VU10U")
 		(at 60.96 182.88 270)
 		(unit 1)
@@ -14855,139 +14953,6 @@
 			(project "valrob-wb-code-1"
 				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "GLCS:LDL212PV33R")
-		(at 110.49 181.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3eb05569-01b3-4b6f-879d-e66b791cec73")
-		(property "Reference" "U2"
-			(at 114.554 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LDL212PV33R"
-			(at 114.554 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "GLCS:DFN-6-1EP_2x2mm_P0.5mm_ST"
-			(at 110.49 173.355 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/ldl212.pdf"
-			(at 110.49 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1.2A Low Dropout Voltage Regulator, High PSSR, Fixed Output 3.3V, DFN6 (2x)"
-			(at 110.49 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "X"
-			(at 110.49 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2969892"
-			(at 110.49 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "STMicroelectronics"
-			(at 110.49 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "LDL212PV33R"
-			(at 110.49 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "aa07ebdb-4c75-4953-bb18-993855bad85c")
-		)
-		(pin "4"
-			(uuid "b5ca6856-fa5c-47a6-bf51-d129b31f5758")
-		)
-		(pin "2"
-			(uuid "7436e2b4-5f7b-43c0-a29c-b109d0fd8eee")
-		)
-		(pin "3"
-			(uuid "665f2f24-c582-4b73-8b48-419230b0de03")
-		)
-		(pin "1"
-			(uuid "a9c0d1fb-4d67-4575-8af2-8099d6c64051")
-		)
-		(instances
-			(project "valrob-wb-code-1"
-				(path "/b12557b3-000f-4a3c-8ce0-4d331d72c14d"
-					(reference "U2")
 					(unit 1)
 				)
 			)
