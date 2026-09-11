@@ -2652,7 +2652,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "24a94e59-aed5-4e4b-99b0-03a6997642b5")
-		(at 131.29 134 180)
+		(at 130.52 134 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
@@ -4122,7 +4122,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "410f078e-35cc-4c98-abf3-200353deec6f")
-		(at 130.02 127.5 180)
+		(at 130 127.75 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C15"
@@ -6252,7 +6252,7 @@
 	(footprint "LED_SMD:LED_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "527d0021-88b1-4391-beef-19227c14cfd0")
-		(at 123 137)
+		(at 125.5 124.75)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
 		(property "Reference" "D15"
@@ -11453,7 +11453,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "7f00b95b-1c88-41cb-8235-68f1c989f46e")
-		(at 131.27 135 180)
+		(at 130.5 135 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
@@ -14680,7 +14680,7 @@
 	(footprint "Inductor_SMD:L_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ad91000f-3c1f-475c-97a6-a43c0dc09ddc")
-		(at 132.79 134.5 90)
+		(at 132.02 134.5 90)
 		(descr "Inductor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "L2"
@@ -15300,7 +15300,7 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b4213917-7e21-41e1-8caf-840971f31320")
-		(at 131.29 136 180)
+		(at 130.52 136 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C10"
@@ -16542,7 +16542,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
 		(uuid "c81dcfa6-0b75-4f6d-9d59-8e7bc200d41f")
-		(at 135 138.75 90)
+		(at 133.75 139.25 90)
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP3"
@@ -18304,9 +18304,9 @@
 			(size 0.2 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U4-GPIO38-Pad43)")
+			(net "Net-(U4-GPIO38)")
 			(pinfunction "GPIO38_43")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "f2ff7b12-1e70-49e3-ac77-676348e62b98")
 		)
 		(pad "44" smd roundrect
@@ -18314,7 +18314,7 @@
 			(size 0.2 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U4-MTCK{slash}JTAG{slash}GPIO39-Pad44)")
+			(net "/BUZZER")
 			(pinfunction "MTCK/JTAG/GPIO39_44")
 			(pintype "bidirectional")
 			(uuid "56abcced-fed5-435e-bacc-d2f6d49c20f0")
@@ -18324,7 +18324,7 @@
 			(size 0.2 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U4-MTDO{slash}JTAG{slash}GPIO40-Pad45)")
+			(net "/RGB1")
 			(pinfunction "MTDO/JTAG/GPIO40_45")
 			(pintype "bidirectional")
 			(uuid "a92d32ed-c99a-4c39-8122-c130954e1249")
@@ -18344,9 +18344,9 @@
 			(size 0.2 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RGB1")
+			(net "unconnected-(U4-MTDI{slash}JTAG{slash}GPIO41-Pad47)")
 			(pinfunction "MTDI/JTAG/GPIO41_47")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "2bc7ecb9-4a4a-469a-873c-d47c2f21b828")
 		)
 		(pad "48" smd roundrect
@@ -18354,9 +18354,9 @@
 			(size 0.2 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BUZZER")
+			(net "unconnected-(U4-MTMS{slash}JTAG{slash}GPIO42-Pad48)")
 			(pinfunction "MTMS/JTAG/GPIO42_48")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "2d4ff756-3f18-4b83-86a2-07a6b1e08b91")
 		)
 		(pad "49" smd roundrect
@@ -19733,7 +19733,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "ede7db43-f21e-49d8-acc4-114b72ea7d13")
-		(at 123 138.5)
+		(at 125.5 126.25)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R15"
@@ -19914,7 +19914,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(R15-Pad1)")
+			(net "Net-(U4-GPIO38)")
 			(pintype "passive")
 			(uuid "258fd2c7-8257-47af-a900-9f009a6c9ebb")
 		)
@@ -21246,7 +21246,7 @@
 		(uuid "057149c6-588c-4e1a-97ed-484a935a91d7")
 	)
 	(via
-		(at 130 136)
+		(at 129.23 136)
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -21255,7 +21255,7 @@
 		(uuid "062f22c3-16f5-40cb-9be1-60138c18fa73")
 	)
 	(via
-		(at 128.75 127.5)
+		(at 128.73 127.75)
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -21345,7 +21345,7 @@
 		(uuid "456345aa-ef56-464b-8e9e-490c65981858")
 	)
 	(via
-		(at 130 134)
+		(at 129.23 134)
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -21408,7 +21408,7 @@
 		(uuid "7f87828d-9ac6-4e45-9911-b40dfbf833c1")
 	)
 	(via
-		(at 130 135)
+		(at 129.23 135)
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -21507,7 +21507,7 @@
 		(uuid "b338c83c-910f-405c-b04c-c68e868f48f5")
 	)
 	(via
-		(at 121 137)
+		(at 123.5 124.75)
 		(size 0.7)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")

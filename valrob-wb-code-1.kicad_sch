@@ -7671,7 +7671,7 @@
 	)
 	(text "CAN Alive"
 		(exclude_from_sim no)
-		(at 271.78 136.144 0)
+		(at 272.288 131.826 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8097,10 +8097,6 @@
 		(uuid "37a374fa-4cc4-4bcc-a5be-61cd39043d94")
 	)
 	(no_connect
-		(at 247.65 124.46)
-		(uuid "3e586ef5-1f47-45f8-92cd-8feee2ef1feb")
-	)
-	(no_connect
 		(at 30.48 96.52)
 		(uuid "478f9e94-bd98-4409-9f27-162076e012de")
 	)
@@ -8125,6 +8121,10 @@
 		(uuid "8940d901-84b5-4c75-861e-5e0b3051491d")
 	)
 	(no_connect
+		(at 181.61 99.06)
+		(uuid "96d36798-6d3a-47fb-bb40-8a8cc8926839")
+	)
+	(no_connect
 		(at 181.61 121.92)
 		(uuid "9b8508db-3b42-4eae-930e-d25c3a6e7483")
 	)
@@ -8143,6 +8143,10 @@
 	(no_connect
 		(at 181.61 78.74)
 		(uuid "a66af7dc-4214-475d-aa22-eadf97d8a85b")
+	)
+	(no_connect
+		(at 181.61 101.6)
+		(uuid "b8dbf1b1-9d07-4724-bab3-d0b5245259e5")
 	)
 	(no_connect
 		(at 181.61 111.76)
@@ -8648,16 +8652,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 101.6) (xy 181.61 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fac4da2-c605-4681-a62f-a55391e23fc1")
-	)
-	(wire
-		(pts
 			(xy 247.65 66.04) (xy 261.62 66.04)
 		)
 		(stroke
@@ -8988,7 +8982,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 147.32) (xy 265.43 146.05)
+			(xy 260.35 135.89) (xy 260.35 134.62)
 		)
 		(stroke
 			(width 0)
@@ -9638,6 +9632,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 124.46) (xy 260.35 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cd132f3-f9d1-4824-bf25-a583a00c3f7f")
+	)
+	(wire
+		(pts
 			(xy 66.04 160.02) (xy 64.77 160.02)
 		)
 		(stroke
@@ -9945,6 +9949,16 @@
 			(type default)
 		)
 		(uuid "a5b9df40-67f0-4ab8-a79c-58de1522ee21")
+	)
+	(wire
+		(pts
+			(xy 181.61 93.98) (xy 172.72 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72536aa-d358-4272-b283-68f5fc5f2d6b")
 	)
 	(wire
 		(pts
@@ -10558,7 +10572,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 138.43) (xy 265.43 134.62)
+			(xy 260.35 124.46) (xy 260.35 127)
 		)
 		(stroke
 			(width 0)
@@ -10668,7 +10682,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 154.94) (xy 265.43 156.21)
+			(xy 260.35 143.51) (xy 260.35 144.78)
 		)
 		(stroke
 			(width 0)
@@ -10685,16 +10699,6 @@
 			(type default)
 		)
 		(uuid "e5917e8a-427c-4e0f-81a3-6659578b84ea")
-	)
-	(wire
-		(pts
-			(xy 173.99 99.06) (xy 181.61 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e73eb2ee-02f8-4db1-a2fc-30093c173d4f")
 	)
 	(wire
 		(pts
@@ -10775,6 +10779,16 @@
 			(type default)
 		)
 		(uuid "f00da505-7ced-468c-a9d9-3689d779a203")
+	)
+	(wire
+		(pts
+			(xy 181.61 96.52) (xy 172.72 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f16f1422-188f-4703-8312-ff2abb2a10da")
 	)
 	(wire
 		(pts
@@ -11217,7 +11231,7 @@
 		(uuid "a06e7c45-de6e-44bf-8844-8185fa3411a7")
 	)
 	(label "RGB1"
-		(at 173.99 99.06 0)
+		(at 172.72 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11317,7 +11331,7 @@
 		(uuid "d425941c-dac2-4ba8-bf06-ae2a9960a1ea")
 	)
 	(label "BUZZER"
-		(at 173.99 101.6 0)
+		(at 172.72 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14215,7 +14229,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 265.43 142.24 0)
+		(at 260.35 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14225,7 +14239,7 @@
 		(dnp no)
 		(uuid "2f19c149-50ec-4864-a244-a415e4b5cc71")
 		(property "Reference" "R15"
-			(at 267.208 140.97 0)
+			(at 262.128 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14236,7 +14250,7 @@
 			)
 		)
 		(property "Value" "5k1"
-			(at 267.208 143.51 0)
+			(at 262.128 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14247,7 +14261,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 263.652 142.24 90)
+			(at 258.572 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14258,7 +14272,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 142.24 0)
+			(at 260.35 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14269,7 +14283,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 265.43 142.24 0)
+			(at 260.35 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14280,7 +14294,7 @@
 			)
 		)
 		(property "Manufacturer" "Uniroyal Elec"
-			(at 265.43 142.24 90)
+			(at 260.35 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14291,7 +14305,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0402WGF5101TCE"
-			(at 265.43 142.24 90)
+			(at 260.35 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14302,7 +14316,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 265.43 142.24 90)
+			(at 260.35 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14313,7 +14327,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C25905"
-			(at 265.43 142.24 90)
+			(at 260.35 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17879,7 +17893,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 265.43 156.21 0)
+		(at 260.35 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17890,7 +17904,7 @@
 		(fields_autoplaced yes)
 		(uuid "6a5d7857-1e05-4d8e-94a4-616314ae0a50")
 		(property "Reference" "#PWR057"
-			(at 265.43 162.56 0)
+			(at 260.35 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17901,7 +17915,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 265.43 161.29 0)
+			(at 260.35 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17912,7 +17926,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 156.21 0)
+			(at 260.35 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17923,7 +17937,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 156.21 0)
+			(at 260.35 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17934,7 +17948,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 265.43 156.21 0)
+			(at 260.35 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18571,7 +18585,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 173.99 101.6 90)
+		(at 172.72 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18581,7 +18595,7 @@
 		(dnp no)
 		(uuid "79829dbc-b3a9-4502-a6b5-f61deb40c215")
 		(property "Reference" "TP5"
-			(at 167.64 101.6 90)
+			(at 166.37 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18591,7 +18605,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 171.9579 99.06 0)
+			(at 170.6879 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18603,7 +18617,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 173.99 96.52 0)
+			(at 172.72 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18614,7 +18628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 96.52 0)
+			(at 172.72 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18625,7 +18639,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 173.99 101.6 0)
+			(at 172.72 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20650,7 +20664,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 173.99 99.06 90)
+		(at 172.72 96.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20660,7 +20674,7 @@
 		(dnp no)
 		(uuid "98f0c1ec-4dc5-42ee-b547-5e67d8bc8eb0")
 		(property "Reference" "TP4"
-			(at 167.64 99.06 90)
+			(at 166.37 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20670,7 +20684,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 171.9579 96.52 0)
+			(at 170.6879 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20682,7 +20696,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 173.99 93.98 0)
+			(at 172.72 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20693,7 +20707,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 93.98 0)
+			(at 172.72 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20704,7 +20718,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 173.99 99.06 0)
+			(at 172.72 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21727,7 +21741,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 265.43 151.13 90)
+		(at 260.35 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21737,7 +21751,7 @@
 		(dnp no)
 		(uuid "a8907aa7-20b5-44f1-bb4f-fba94b697796")
 		(property "Reference" "D15"
-			(at 265.938 146.304 90)
+			(at 260.858 134.874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21748,7 +21762,7 @@
 			)
 		)
 		(property "Value" "YELLOW"
-			(at 265.938 148.844 90)
+			(at 260.858 137.414 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21759,7 +21773,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21770,7 +21784,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21781,7 +21795,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21792,7 +21806,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21803,7 +21817,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21814,7 +21828,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C2296"
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21825,7 +21839,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21836,7 +21850,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "KT-0805Y"
-			(at 265.43 151.13 0)
+			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
