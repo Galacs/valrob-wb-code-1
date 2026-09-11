@@ -11114,7 +11114,7 @@
 		)
 		(uuid "660750ab-a06b-4b54-b078-7f574b6f0428")
 	)
-	(label "BTN"
+	(label "BOOT"
 		(at 146.05 45.72 180)
 		(effects
 			(font
