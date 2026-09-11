@@ -389,7 +389,7 @@
 		(descr "SMD Tactile Switch, 3.9x3x2 mm, https://lcsc.com/datasheet/lcsc_datasheet_2504101957_XUNPU-TS-1088-AR02016_C720477.pdf")
 		(tags "Tactile Switch")
 		(property "Reference" "SW1"
-			(at 0 -2.25 0)
+			(at -0.5 2.25 0)
 			(layer "F.SilkS")
 			(uuid "890fc168-cff4-4aa2-9d1b-88887c676611")
 			(effects
@@ -3174,7 +3174,7 @@
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
 		(property "Reference" "J4"
-			(at 0.25 4.25 180)
+			(at -1.5 4.25 180)
 			(layer "F.SilkS")
 			(uuid "959a3a7c-adae-4bc5-a429-78bd1bac79af")
 			(effects
@@ -3901,7 +3901,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
 		(property "Reference" "D2"
-			(at -2.75 0 0)
+			(at 0 -1.5 0)
 			(layer "F.SilkS")
 			(uuid "2da92e56-301e-4924-812d-7db314cb9818")
 			(effects
@@ -4385,7 +4385,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C12"
-			(at 0 -1 0)
+			(at -2 0 0)
 			(layer "F.SilkS")
 			(uuid "6c4659d3-f658-49fc-a941-3fa2450d6d93")
 			(effects
@@ -5312,7 +5312,7 @@
 		(descr "MagneticBuzzer Huaneng_MLT-5020 https://www.lcsc.com/datasheet/C94598.pdf")
 		(tags "MagneticBuzze Huaneng_MLT-5020 smd")
 		(property "Reference" "BZ1"
-			(at 3.748116 -0.560302 180)
+			(at 3.595243 -0.48995 180)
 			(layer "F.SilkS")
 			(uuid "87d5ec91-058f-49cd-8b8c-46c34717a558")
 			(effects
@@ -9487,7 +9487,7 @@
 		(descr "SMD Tactile Switch, 3.9x3x2 mm, https://lcsc.com/datasheet/lcsc_datasheet_2504101957_XUNPU-TS-1088-AR02016_C720477.pdf")
 		(tags "Tactile Switch")
 		(property "Reference" "SW2"
-			(at -3.5 0 180)
+			(at 2.75 2.61 180)
 			(layer "F.SilkS")
 			(uuid "6cd0eed7-e8bc-42ab-b677-f0f334debc3e")
 			(effects
@@ -10233,7 +10233,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R12"
-			(at -2.01 0 90)
+			(at 0.24 1 90)
 			(layer "F.SilkS")
 			(uuid "c3dca095-5e65-4b4a-b42c-0715cdf7ef8e")
 			(effects
@@ -10443,7 +10443,7 @@
 		(descr "JST XH series connector, B3B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
 		(property "Reference" "J1"
-			(at 2.5 -3.55 0)
+			(at 6.5 -3.55 0)
 			(layer "F.SilkS")
 			(uuid "fbc9c0a8-a060-42ba-8e8f-f7c3437e3ae4")
 			(effects
@@ -13694,7 +13694,7 @@
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED")
 		(property "Reference" "D13"
-			(at 0 1.5 270)
+			(at -2.25 0.5 0)
 			(layer "F.SilkS")
 			(uuid "d92f7bb2-d394-454f-85e9-f47e0d524af5")
 			(effects
@@ -16681,7 +16681,7 @@
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP3"
-			(at 2 0 180)
+			(at -0.25 -2.5 180)
 			(layer "F.SilkS")
 			(uuid "30d5a562-25b2-453d-9fe6-60442a83eec9")
 			(effects
@@ -19031,7 +19031,7 @@
 		(property "Reference" "TP5"
 			(at 2 0 180)
 			(layer "F.SilkS")
-			(uuid "a06269db-c1d1-49bf-9df8-65b00b70e7bb")
+			(uuid "d8f3e348-8c83-4e2e-9b99-1b6879e66b2f")
 			(effects
 				(font
 					(size 0.75 0.75)
@@ -19042,7 +19042,7 @@
 		(property "Value" "TestPoint"
 			(at 0 2.05 90)
 			(layer "F.Fab")
-			(uuid "cc958552-c39e-48b6-8814-5c5a2365560e")
+			(uuid "f358b762-53e2-4c29-8e97-a449bd0c931d")
 			(effects
 				(font
 					(size 1 1)
@@ -19055,7 +19055,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa4c2f7d-9946-4b16-9f80-65c69ea1d4f4")
+			(uuid "05d98ef8-84cc-401f-8e46-ebba847f3bec")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19068,7 +19068,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d1e63a5d-5d46-465d-a0b9-0f6a0a25742d")
+			(uuid "a283705d-51f6-4624-984c-127ee483d4ce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19139,7 +19139,7 @@
 		(descr "JST XH series connector, B6B-XH-AM, with boss (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical boss")
 		(property "Reference" "J6"
-			(at 9 4 0)
+			(at 16 -2 0)
 			(layer "F.SilkS")
 			(uuid "1e775b01-3bdc-434f-a2c6-cd7ef58e5535")
 			(effects
@@ -22576,6 +22576,32 @@
 		)
 		(embedded_fonts no)
 	)
+	(gr_poly
+		(pts
+			(xy 136.185037 139.301502) (xy 137.015708 138.077032) (xy 135.415897 138.089338) (xy 135.63741 138.243166)
+			(xy 136.000444 138.550822)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "768a6119-96e6-4b67-acb7-d8fd2f297a19")
+	)
+	(gr_poly
+		(pts
+			(xy 133.766861 139.264584) (xy 133.040793 138.077032) (xy 134.548308 138.089338) (xy 134.425245 138.193941)
+			(xy 134.136049 138.372381) (xy 133.951455 138.661578)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d9904a4b-150b-4fa3-b3fe-7e9d69fe9a05")
+	)
 	(gr_arc
 		(start 106 108)
 		(mid 107.464466 104.464466)
@@ -22659,6 +22685,259 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "cbc79322-0cce-4afe-8bbf-891765dcaed1")
+	)
+	(gr_text "BOOT"
+		(at 108.018765 120.259827 0)
+		(layer "F.SilkS" knockout)
+		(uuid "c3c9e899-152b-4731-8644-0b52411e9010")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "G"
+		(at 116.312185 118.920121 0)
+		(layer "F.SilkS" knockout)
+		(uuid "67c01422-9e74-4876-be0e-2de591deabf8")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "R"
+		(at 120.692812 123.396441 0)
+		(layer "F.SilkS" knockout)
+		(uuid "0389c26f-749c-4fa0-9f4a-cbb54e10861f")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CL"
+		(at 124.5 107.75 0)
+		(layer "F.SilkS" knockout)
+		(uuid "9af41796-5dad-450c-bbd7-ea277d620884")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CH"
+		(at 124.5 110 0)
+		(layer "F.SilkS" knockout)
+		(uuid "8e8735e5-5494-4758-895f-2e6bc34796f7")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CAN"
+		(at 127.204462 124.416443 0)
+		(layer "F.SilkS" knockout)
+		(uuid "0aafb3fc-5856-4fc8-b7bc-2b88eb8e1c43")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+3V3"
+		(at 133 138 0)
+		(layer "F.SilkS" knockout)
+		(uuid "600248cf-34c1-4f3c-b80f-39f899bc2f24")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RST"
+		(at 138.005028 122.906786 0)
+		(layer "F.SilkS" knockout)
+		(uuid "877eb47f-ae5b-43fb-9951-a173e619301c")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+5V"
+		(at 142.200965 126.383558 90)
+		(layer "F.SilkS" knockout)
+		(uuid "fde85726-19f6-4d55-9bfb-55d09e1e8763")
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "120Ω"
+		(at 147 110.5 -270)
+		(layer "F.SilkS")
+		(uuid "34297bd0-92bd-4516-8a35-5de9325e4e74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+"
+		(at 120.709524 133.5 -90)
+		(layer "F.SilkS" knockout)
+		(uuid "ac3fac94-fe73-46f5-a092-5da5806eafde")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "R"
+		(at 119.25 140.5 0)
+		(layer "F.SilkS" knockout)
+		(uuid "032bbc68-b58c-4bd5-ba0e-c18f855771dd")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RX"
+		(at 120.209524 132.25 -0)
+		(layer "F.SilkS" knockout)
+		(uuid "75d05c29-f687-426e-9f41-862e45c8ac50")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "TX"
+		(at 120.459524 127.25 -0)
+		(layer "F.SilkS" knockout)
+		(uuid "37ce0fd2-7838-4057-98bd-2a1bba92478e")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "G"
+		(at 120.459524 129.75 -0)
+		(layer "F.SilkS" knockout)
+		(uuid "eccc1a88-bc05-4fb5-aa64-a106ac767789")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 121.5 140.5 0)
+		(layer "F.SilkS" knockout)
+		(uuid "9196133d-dffd-461c-a527-ab26fdb9c259")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "2"
+		(at 124 140.5 0)
+		(layer "F.SilkS" knockout)
+		(uuid "2d68326f-f33c-4d48-8ab6-ee878269856c")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "1"
+		(at 126.75 140.5 0)
+		(layer "F.SilkS" knockout)
+		(uuid "9ed638c1-4172-4958-851d-ea0fcb9cc9d3")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "-"
+		(at 148.540286 112.660301 0)
+		(layer "F.SilkS" knockout)
+		(uuid "29d8d880-bde0-46e1-987e-301fa6451f66")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "-"
+		(at 130.743834 140.75 90)
+		(layer "F.SilkS" knockout)
+		(uuid "7f59f7ec-5fb0-4d0e-ac0f-64528e9ba429")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+"
+		(at 147.493272 111.410301 180)
+		(layer "F.SilkS" knockout)
+		(uuid "9c67423d-7256-4ffa-bb31-cb675e90ce3e")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
 	)
 	(gr_text "+3V3"
 		(at 136.25 139.5 0)
